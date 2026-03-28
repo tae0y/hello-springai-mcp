@@ -5,9 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
 public class HellospringaimcpApplication {
-
-	public static void main(String[] args) {
-		SpringApplication.run(HellospringaimcpApplication.class, args);
-	}
-
+  public static void main(String[] args) {
+    SpringApplication.run(HellospringaimcpApplication.class, args);
+  }
 }
