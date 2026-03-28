@@ -3,4 +3,5 @@ dependencies {
 
 	// Spring AI
 	implementation 'org.springframework.ai:spring-ai-starter-mcp-server'
+	implementation 'org.springaicommunity:mcp-annotations:0.8.0'
 }
