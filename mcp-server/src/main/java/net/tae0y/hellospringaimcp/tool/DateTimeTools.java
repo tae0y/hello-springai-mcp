@@ -4,8 +4,8 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
-import org.springframework.ai.tool.annotation.Tool;
-import org.springframework.ai.tool.annotation.ToolParam;
+import org.springaicommunity.mcp.annotation.McpTool;
+import org.springaicommunity.mcp.annotation.McpToolParam;
 import org.springframework.context.i18n.LocaleContextHolder;
 import org.springframework.stereotype.Component;
 
@@ -14,7 +14,7 @@ import lombok.extern.slf4j.Slf4j;
 @Component
 @Slf4j
 public class DateTimeTools {
-  @Tool(description = "현재 날짜와 시간 정보를 제공합니다.")
+  @McpTool(description = "현재 날짜와 시간 정보를 제공합니다.")
   public String getCurrentDateTime() {
     String nowTime = LocalDateTime.now()
             .atZone(LocaleContextHolder.getTimeZone().toZoneId())
@@ -23,9 +23,9 @@ public class DateTimeTools {
     return nowTime;
   }
 
-  @Tool(description = "지정된 시간에 알람을 설정합니다.")
+  @McpTool(description = "지정된 시간에 알람을 설정합니다.")
   public void setAlarm(
-      @ToolParam(description = "ISO-8601 형식의 시간", required = true)
+      @McpToolParam(description = "ISO-8601 형식의 시간", required = true)
       String time) {
     /*
     LLM은 다음과 같은 값을 제공할 수 있습니다.
